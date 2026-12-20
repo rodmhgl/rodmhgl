@@ -7,6 +7,30 @@ I build and run cloud platforms for organizations that get audited. Most recentl
 > **Open to work (remote only).** Cloud, DevOps, and Platform Engineering roles, including platform architect and staff-level positions. Based in Houston, TX.
 > [Resume](https://www.therealrodstewart.com) · [LinkedIn](https://www.linkedin.com/in/therealrodstewart) · [rodstewart@gmail.com](mailto:rodstewart@gmail.com)
 
+<!-- cool-readme:start -->
+<!-- Cards by github-cool-readme: https://github.com/pedrocatalao/github-cool-readme -->
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rodmhgl/rodmhgl/cards/summary-dark.svg">
+  <img src="https://raw.githubusercontent.com/rodmhgl/rodmhgl/cards/summary-light.svg" width="400" alt="GitHub stats">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rodmhgl/rodmhgl/cards/languages-dark.svg">
+  <img src="https://raw.githubusercontent.com/rodmhgl/rodmhgl/cards/languages-light.svg" width="400" alt="Most used languages">
+</picture>
+</p>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rodmhgl/rodmhgl/cards/contributions-dark.svg">
+  <img src="https://raw.githubusercontent.com/rodmhgl/rodmhgl/cards/contributions-light.svg" width="400" alt="Notable contributions">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rodmhgl/rodmhgl/cards/weekly-dark.svg">
+  <img src="https://raw.githubusercontent.com/rodmhgl/rodmhgl/cards/weekly-light.svg" width="400" alt="Weekly rhythm">
+</picture>
+</p>
+<!-- cool-readme:end -->
+
 ## Work you can't see here
 
 Most of my professional code lives in private repositories. The short version:
@@ -56,27 +80,3 @@ Verify on [Credly](https://www.credly.com/users/rodney-stewart) or my [Linux Fou
 | Security | Policy as code, GitHub Advanced Security, Defender for Cloud, Key Vault, External Secrets Operator |
 | Observability | Prometheus, OpenTelemetry, Grafana, Azure Monitor |
 | Languages | Go, Python, Bash, PowerShell |
-
-<!-- cool-readme:start -->
-<!-- Cards by github-cool-readme: https://github.com/pedrocatalao/github-cool-readme -->
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rodmhgl/rodmhgl/cards/summary-dark.svg">
-  <img src="https://raw.githubusercontent.com/rodmhgl/rodmhgl/cards/summary-light.svg" width="400" alt="GitHub stats">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rodmhgl/rodmhgl/cards/languages-dark.svg">
-  <img src="https://raw.githubusercontent.com/rodmhgl/rodmhgl/cards/languages-light.svg" width="400" alt="Most used languages">
-</picture>
-</p>
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rodmhgl/rodmhgl/cards/contributions-dark.svg">
-  <img src="https://raw.githubusercontent.com/rodmhgl/rodmhgl/cards/contributions-light.svg" width="400" alt="Notable contributions">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rodmhgl/rodmhgl/cards/weekly-dark.svg">
-  <img src="https://raw.githubusercontent.com/rodmhgl/rodmhgl/cards/weekly-light.svg" width="400" alt="Weekly rhythm">
-</picture>
-</p>
-<!-- cool-readme:end -->
